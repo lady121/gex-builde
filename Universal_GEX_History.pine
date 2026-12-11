@@ -1,7 +1,7 @@
 //@version=6
 indicator("Universal GEX History (Smart Labels)", overlay=true, max_labels_count=500, max_lines_count=500)
 
-// --- Generated 2026-12-10 ---
+// --- Generated 2026-12-11 ---
 // Architecture: Date-Keyed Lookup + Smart Label Persistence
 
 // --- Settings ---
@@ -332,6 +332,7 @@ f_data_ET(int ymd) =>
         20261202 => [17.0, "GEX: $0 | D: Δ0.00", 17.0, "GEX: $0 | D: Δ0.00", float(na), 0.0, ""]
         20261205 => [19.0, "GEX: $220K | D: Δ0.73", 16.5, "GEX: $0 | D: Δ0.00", 16.75, 0.0, "19.0: $220K, Δ0.73"]
         20261206 => [19.0, "GEX: $220K | D: Δ0.73", 16.5, "GEX: $0 | D: Δ0.00", 16.75, 0.0, "19.0: $220K, Δ0.73"]
+        20261211 => [18.0, "GEX: $21K | D: Δ0.93", 16.5, "GEX: $0 | D: Δ1.00", 17.75, 0.9997, "18.0: $21K, Δ0.93"]
         => [float(na), "", float(na), "", float(na), 0.0, ""]
 
 f_data_NOK(int ymd) =>
@@ -893,7 +894,7 @@ f_arrays_EOSE() =>
     [array.from(8.0, 7.0), array.from(30, 25), array.from(1, 1), array.from('[$1.7M, Δ0.31]', '[$1.4M, Δ0.41]')]
 
 f_arrays_ET() =>
-    [array.from(19.0), array.from(30), array.from(1), array.from('[$220K, Δ0.73]')]
+    [array.from(18.0), array.from(30), array.from(1), array.from('[$21K, Δ0.93]')]
 
 f_arrays_NOK() =>
     [array.from(15.0), array.from(30), array.from(1), array.from('[$19.3M, Δ0.28]')]
