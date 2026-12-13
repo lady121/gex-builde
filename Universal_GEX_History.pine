@@ -1,7 +1,7 @@
 //@version=6
 indicator("Universal GEX History (Smart Labels)", overlay=true, max_labels_count=500, max_lines_count=500)
 
-// --- Generated 2026-12-12 ---
+// --- Generated 2026-12-13 ---
 // Architecture: Date-Keyed Lookup + Smart Label Persistence
 
 // --- Settings ---
@@ -334,6 +334,7 @@ f_data_ET(int ymd) =>
         20261206 => [19.0, "GEX: $220K | D: Δ0.73", 16.5, "GEX: $0 | D: Δ0.00", 16.75, 0.0, "19.0: $220K, Δ0.73"]
         20261211 => [18.0, "GEX: $21K | D: Δ0.93", 16.5, "GEX: $0 | D: Δ1.00", 17.75, 0.9997, "18.0: $21K, Δ0.93"]
         20261212 => [20.0, "GEX: $22.9M | D: Δ0.08", 19.0, "GEX: $10.2M | D: Δ-0.21", 17.75, 0.0, "20.0: $22.2M, Δ0.08\n19.0: $-7.5M, Δ-0.21"]
+        20261213 => [20.0, "GEX: $22.9M | D: Δ0.08", 19.0, "GEX: $10.2M | D: Δ-0.21", 17.75, 0.0, "20.0: $22.2M, Δ0.08\n19.0: $-7.5M, Δ-0.21"]
         => [float(na), "", float(na), "", float(na), 0.0, ""]
 
 f_data_NOK(int ymd) =>
